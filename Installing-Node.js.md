@@ -11,3 +11,8 @@ Node.jsをインストールしてみようヘ(^o^)ノ
 
 #### インストラーでインストール
 * [Downloads](https://nodejs.org/en/download/) から 各環境のインストーラーをダウンロードしてインストール
+
+#### npmのアップデート
+```
+$ npm update -g npm
+```
