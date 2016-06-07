@@ -1,1 +1,3 @@
 最小構成でReact.jsとES6を体験しようヘ(^o^)ノ
+
+STEP01 - [[Installing Node.js|https://github.com/shinosakarb/es6-react-hands-on/wiki/Installing-Node.js]]
