@@ -1,7 +1,6 @@
 ReactでHello Worldヘ(^o^)ノ
 
 #### プロジェクトを作成
-* ディレクトリを作成するだけ
 ```bash
 $ mkdir es6-react-sample
 $ cd es6-react-sample
