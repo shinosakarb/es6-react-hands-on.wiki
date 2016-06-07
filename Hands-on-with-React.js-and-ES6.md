@@ -2,4 +2,4 @@
 
 STEP01 - [[Installing Node.js|https://github.com/shinosakarb/es6-react-hands-on/wiki/Installing-Node.js]]
 
-STEP02 - Hello World
+STEP02 - [[Hello World|https://github.com/shinosakarb/es6-react-hands-on/wiki/Hello-World]]
