@@ -110,6 +110,15 @@ ReactDom.render(<App />, document.getElementById('app'))
 }
 ```
 
+#### webpack-dev-serverを起動
+```
+$ npm start
+```
+
+画面に Hello Worldが表示されたら 🎉 
+
+App.jsのdivタグないの文字を変更して、保存してみようー 😁 
+
 #### ディレクトリツリー
 ```
 $ tree
