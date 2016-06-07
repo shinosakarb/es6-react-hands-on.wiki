@@ -114,7 +114,7 @@ ReactDom.render(<App />, document.getElementById('app'))
 $ npm start
 ```
 
-localhost:5000 にアクセスして Hello Worldが表示されたら 🎉 
+http://localhost:5000 にアクセスして Hello Worldが表示されたら 🎉 
 
 App.jsのdivタグないの文字を変更して、保存してみようー 😁 
 
