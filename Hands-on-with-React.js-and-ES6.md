@@ -10,4 +10,6 @@ STEP04 - State
 
 STEP05 - Refs
 
-STEP06 - Component
+STEP06 - Children
+
+STEP07 - Mixin
