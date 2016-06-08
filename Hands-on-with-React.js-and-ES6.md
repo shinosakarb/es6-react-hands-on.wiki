@@ -4,7 +4,7 @@ STEP01 - [[Installing Node.js|https://github.com/shinosakarb/es6-react-hands-on/
 
 STEP02 - [[Hello World|https://github.com/shinosakarb/es6-react-hands-on/wiki/Hello-World]]
 
-STEP03 - Props
+STEP03 - [[Props|https://github.com/shinosakarb/es6-react-hands-on/wiki/Props]]
 
 STEP04 - State
 
