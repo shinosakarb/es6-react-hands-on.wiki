@@ -8,8 +8,6 @@ STEP03 - [[Props|https://github.com/shinosakarb/es6-react-hands-on/wiki/Props]]
 
 STEP04 - State
 
-STEP05 - Event
+STEP05 - Refs
 
-STEP06 - Refs
-
-STEP07 - Component
+STEP06 - Component
