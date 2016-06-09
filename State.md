@@ -1,6 +1,8 @@
 React.jsのStateを理解しようヘ(^o^)ノ
 
 #### Stateを使ってみる (App.js)
+* Reactはstateを変更すると、変更された部分を再描画（実際はすべてなんだけど）してくれるのでDOMの管理しなくていい
+   * propsも変更できるけど再描画してくれない（プロパティだからね)
 * `this.state.xxx` って感じでアクセスできる
 ```
 import React from 'react'
