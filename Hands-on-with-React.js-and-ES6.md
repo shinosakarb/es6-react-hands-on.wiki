@@ -6,7 +6,7 @@ STEP02 - [[Hello World|https://github.com/shinosakarb/es6-react-hands-on/wiki/He
 
 STEP03 - [[Props|https://github.com/shinosakarb/es6-react-hands-on/wiki/Props]]
 
-STEP04 - State
+STEP04 - [[State|https://github.com/shinosakarb/es6-react-hands-on/wiki/State]]
 
 STEP05 - Refs
 
